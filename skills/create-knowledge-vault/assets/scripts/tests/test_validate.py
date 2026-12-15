@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import validate as V  # noqa: E402
 
 ASSETS = os.environ.get(
-    "CKV_ASSETS", "/mnt/projects/create-knowledge-vault/skills/create-knowledge-vault/assets/vault")
+    "CKV_ASSETS", "/mnt/projects/agent-skills/skills/create-knowledge-vault/assets/vault")
 TODAY = datetime.date.today().isoformat()
 TYPE_ROWS = """\
 | source | sources | | knowledge | source.md | Summary and provenance of one captured artefact |

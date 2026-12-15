@@ -1,12 +1,19 @@
 {
-  "name": "create-knowledge-vault",
-  "description": "Marketplace for the create-knowledge-vault skill.",
+  "name": "agent-skills",
   "owner": { "name": "Felipe Teixeira Moraes" },
+  "metadata": {
+    "description": "Agent Skills by Felipe Teixeira Moraes.",
+    "version": "0.2.0"
+  },
   "plugins": [
     {
       "name": "create-knowledge-vault",
+      "description": "Interview-driven creation of a Markdown knowledge vault (LLM wiki) with governance, taxonomy, templates, vault skills and git, identical across agent harnesses.",
       "source": "./",
-      "description": "Interview-driven creation of a Markdown knowledge vault (LLM wiki) with governance, taxonomy, templates, vault skills and git."
+      "strict": false,
+      "license": "MIT",
+      "homepage": "https://github.com/fmoraes-dev/agent-skills#create-knowledge-vault",
+      "skills": ["./skills/create-knowledge-vault"]
     }
   ]
 }
