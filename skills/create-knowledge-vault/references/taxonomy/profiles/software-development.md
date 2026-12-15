@@ -17,6 +17,7 @@ Base types this profile leans on: `concept`, `decision`, `pattern`, `reference` 
 ## Defaults
 
 - File names of `event` notes start with `YYYY-MM-DD-`; recordings and transcripts stay in `raw/`, the curated record lives in `wiki/events/`.
+- `event` uses the `work` status set: incidents move open → in-progress → done; meetings, releases and milestones are written as `done` once they have happened (`open` while upcoming).
 - `task` frontmatter gains `owner` and `due`; tasks capture work that needs durable context, not every ticket.
 - `decision` notes use the `decision` status set and `supersedes` when a decision is revisited.
 - Keep unknowns as `question` notes until resolved; never fill a gap with a guess.

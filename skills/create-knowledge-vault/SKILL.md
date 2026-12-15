@@ -120,7 +120,7 @@ Create the vault from `assets/`:
 | `__EXTRA_LAYOUT_ROWS__`, `__EXTRA_WORKFLOW_SECTIONS__`, `__EXTRA_CONTRACT_ROWS__` | Step 3 branches, or an empty string |
 | `__DATE__` | today, `YYYY-MM-DD` |
 | `__ACTOR__` | your real identity: the human's name, or the agent or model actually running |
-| `__UUID__` | a fresh v4 UUID **per file**, from a tool, never typed |
+| `__UUID__` | a fresh v4 UUID **per file**, from a tool, never typed: `uuidgen`, `python3 -c "import uuid;print(uuid.uuid4())"`, `cat /proc/sys/kernel/random/uuid` (Linux), PowerShell `[guid]::NewGuid()` |
 
 Done when every row of the approved tree exists on disk and a search for `__[A-Z][A-Z0-9_]*__` outside `_templates/` finds nothing.
 

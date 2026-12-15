@@ -28,6 +28,8 @@ For Cursor, add the same link at `.cursor/skills` when Step 1 found Cursor: disc
 
 Verify: list `.claude/skills/` and see the five vault skills.
 
+**When the harness refuses the link.** Some harnesses protect their own configuration folder from agent writes (Claude Code refuses to create `.claude/skills` from inside a session). Do not work around it: create everything else, then give the human the exact link command for their OS from the table above, and list the step as pending in the report.
+
 **Fallback when links fail** (Windows without Developer Mode, filesystems without symlinks): copy `.agents/skills/` to `.claude/skills/`, and say in the report that the copy exists. The validator (C19) fails when the copy drifts from `.agents/skills/`; after editing a skill, re-copy.
 
 **Git and Windows.** Git stores the link as a symlink. A Windows clone with `core.symlinks=false` turns it into a small text file; the fix after cloning is to delete that file and run the link command above (or the copy fallback). Note this in the bootstrap log when the human's team uses Windows.

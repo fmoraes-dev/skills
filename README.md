@@ -24,6 +24,8 @@ Pick one method per agent; installing twice gives you the skill twice.
 | GitHub CLI ≥ 2.90 | `gh skill install fmoraes-dev/create-knowledge-vault` |
 | Manual | copy `skills/create-knowledge-vault/` into `~/.claude/skills/`, `~/.agents/skills/`, or a project's `.agents/skills/` |
 
+If your harness blocks reads outside the working directory (Claude Code's `blockReadsOutsideWorkingDirectories`, sandboxed agents), a symlinked install loads `SKILL.md` but not its references and assets. Install a real copy instead (`npx skills add … --copy`, or the manual copy), or allow the skill's directory (`claude --add-dir <path>`).
+
 ## Use
 
 Ask your agent to create a knowledge vault ("set up a knowledge vault for our platform team"). It will survey your machine, then ask its first round.

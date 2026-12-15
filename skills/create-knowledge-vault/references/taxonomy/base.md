@@ -74,6 +74,12 @@ The rows written into the `## Note types` table of `_system/SCHEMA.md`:
 | <type> | <folder> | <kinds, comma-separated> | <status set> | <template file> | <one-line description> |
 ```
 
+Empty cells stay empty (no dash). The system row is always:
+
+```
+| log |  |  | log | log.md | Run log; lives in logs/, not wiki/ |
+```
+
 ## Why this base
 
 Measured across four working vaults (about 7,600 wiki notes): these are the types used in three or more vaults after merging synonyms, plus the four that are declared everywhere or heavily used in two. Twenty-two of seventy declared types in those vaults never received a note, which is why folders are lazy and profile types are opt-in.
