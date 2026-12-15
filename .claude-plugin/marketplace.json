@@ -1,9 +1,11 @@
 {
   "name": "agent-skills",
-  "owner": { "name": "Felipe Teixeira Moraes" },
+  "owner": {
+    "name": "Felipe Teixeira Moraes"
+  },
   "metadata": {
     "description": "Agent Skills by Felipe Teixeira Moraes.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -13,7 +15,20 @@
       "strict": false,
       "license": "MIT",
       "homepage": "https://github.com/fmoraes-dev/agent-skills#create-knowledge-vault",
-      "skills": ["./skills/create-knowledge-vault"]
+      "skills": [
+        "./skills/create-knowledge-vault"
+      ]
+    },
+    {
+      "name": "hermes-profile-identity-designer",
+      "description": "Create, grade and standardize SOUL.md identity files for Hermes Agent profiles.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "homepage": "https://github.com/fmoraes-dev/agent-skills#hermes-profile-identity-designer",
+      "skills": [
+        "./skills/hermes-profile-identity-designer"
+      ]
     }
   ]
 }

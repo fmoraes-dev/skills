@@ -7,6 +7,7 @@
 | skill | what it does |
 |---|---|
 | [create-knowledge-vault](#create-knowledge-vault) | Interviews you, then scaffolds a Markdown knowledge vault (LLM wiki) with governance, taxonomy, templates, vault skills, a validator and git. |
+| [hermes-profile-identity-designer](#hermes-profile-identity-designer) | Creates, grades and standardizes `SOUL.md` identity files for [Hermes Agent](https://hermes-agent.nousresearch.com) profiles, including families of profiles serving one operator. Hermes only. |
 
 ## Install
 
@@ -64,3 +65,21 @@ CKV_ASSETS="$PWD/../vault" VALIDATE_NO_YAML=1 python3 -m unittest discover -s te
 ```
 
 Without `CKV_ASSETS` the tests that build a vault from the shipped assets are skipped.
+
+---
+
+## hermes-profile-identity-designer
+
+Designs `SOUL.md`, the identity file of a Hermes Agent profile: who the agent is, what it protects, how it talks, when it uses tools, what it may remember, and when it stops to ask. It keeps project rules, live facts, secrets and procedures out of the identity, where they belong in `AGENTS.md`, memory, config or skills.
+
+Three modes:
+
+- **Generate**: asks for the profile's purpose, drafts every section from a lightweight template, then walks through the sections one at a time with your approval.
+- **Grade**: scores an existing `SOUL.md` against a 13-category rubric and returns the highest-impact fixes, without rewriting.
+- **Standardize / Update**: rewrites an existing `SOUL.md` into the standard structure while preserving its voice and hard limits, with gates that catch dropped limits and sections before you see the proposal.
+
+For several profiles serving one operator, a doctrine reference covers division of labor, routing when ownership is unclear, standing mandates, gate proportionality, reporting cadence and a coordinator profile; another covers provisioning a new sibling (cloning, undoing inherited memory, enforcing limits in config, a fresh-session test).
+
+**Install:** `npx skills add fmoraes-dev/agent-skills --skill hermes-profile-identity-designer`, or copy `skills/hermes-profile-identity-designer/` into `~/.hermes/skills/` (or a profile's `skills/`).
+
+**Use:** in Hermes, "create a SOUL.md for a research analyst profile", "grade this SOUL.md", or "standardize this SOUL.md but keep the voice and hard limits". The output targets `~/.hermes/profiles/<profile-name>/SOUL.md`; the skill never writes to a live profile without your confirmation.
