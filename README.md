@@ -42,3 +42,14 @@ skills/create-knowledge-vault/
 ## License
 
 MIT.
+
+## Testing the validator
+
+The validator and its tests live in `skills/create-knowledge-vault/assets/scripts/`; a new vault receives only `validate.py`. From that folder:
+
+```sh
+CKV_ASSETS="$PWD/../vault" python3 -m unittest discover -s tests
+CKV_ASSETS="$PWD/../vault" VALIDATE_NO_YAML=1 python3 -m unittest discover -s tests
+```
+
+Without `CKV_ASSETS` the tests that build a vault from the shipped assets are skipped.
