@@ -1,0 +1,9 @@
+{
+  "name": "create-knowledge-vault",
+  "description": "Interview-driven creation of a Markdown knowledge vault (LLM wiki) with governance, taxonomy, templates, vault skills and git, identical across agent harnesses.",
+  "version": "0.1.0",
+  "author": { "name": "Felipe Teixeira Moraes" },
+  "homepage": "https://github.com/fmoraes-dev/create-knowledge-vault",
+  "repository": "https://github.com/fmoraes-dev/create-knowledge-vault",
+  "license": "MIT"
+}

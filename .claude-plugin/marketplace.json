@@ -1,0 +1,12 @@
+{
+  "name": "create-knowledge-vault",
+  "description": "Marketplace for the create-knowledge-vault skill.",
+  "owner": { "name": "Felipe Teixeira Moraes" },
+  "plugins": [
+    {
+      "name": "create-knowledge-vault",
+      "source": "./",
+      "description": "Interview-driven creation of a Markdown knowledge vault (LLM wiki) with governance, taxonomy, templates, vault skills and git."
+    }
+  ]
+}

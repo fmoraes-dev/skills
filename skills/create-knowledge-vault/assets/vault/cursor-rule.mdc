@@ -1,0 +1,7 @@
+---
+description: "__VAULT_NAME__ knowledge vault rules"
+globs: ["**/*.md"]
+alwaysApply: true
+---
+
+This repository is a Markdown knowledge vault. Read `AGENTS.md` at the repository root and follow it before reading broadly or writing anything. `AGENTS.md` and `_system/` are the source of truth; this rule only points to them.

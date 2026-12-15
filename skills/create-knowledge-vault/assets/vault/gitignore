@@ -1,0 +1,20 @@
+# Editor and harness state (machine-local)
+.obsidian/
+.trash/
+.claude/settings.local.json
+.claude/scheduled_tasks.*
+.cursor/*.local.*
+
+# Generated artefacts (the tools that build them stay tracked)
+*.sqlite
+*.sqlite-journal
+last-report.json
+__pycache__/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
