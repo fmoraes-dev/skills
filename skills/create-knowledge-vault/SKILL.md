@@ -103,7 +103,7 @@ Settle open items in further rounds. Done when the human approves the tree, the 
 Create the vault from `assets/`:
 
 1. Copy `assets/vault/` into the target. Rename `gitignore` → `.gitignore`, `gitattributes` → `.gitattributes`, and `cursor-rule.mdc` → `.cursor/rules/vault.mdc` (only if Cursor is in use; drop `CLAUDE.md` if Claude Code is not).
-2. Copy `assets/scripts/validate.py` to `_system/scripts/validate.py`.
+2. Copy `assets/scripts/validate.py` to `_system/scripts/validate.py`. If this copy of the skill has no such file, skip this item and note it in the report.
 3. Copy each folder of `assets/vault-skills/` to `.agents/skills/`, then wire `.claude/skills` (and `.cursor/skills` for Cursor) per `harnesses.md`.
 4. Create `raw/`, `raw/processed/`, `raw/promoted/`, `raw/assets/`, `wiki/` and `logs/`, each holding an empty `.gitkeep` until its first file. No type folders under `wiki/`.
 5. Generate `_templates/<type>.md` for each accepted type with its own body skeleton (rule in `base.md`; skeletons in `base.md` and the profile).
@@ -126,7 +126,7 @@ Done when every row of the approved tree exists on disk and a search for `__[A-Z
 
 ## Step 6: Validate
 
-1. Run `python _system/scripts/validate.py` (or `python3`, `py`). Without Python, walk the checklist in `_system/operating-contracts/validation-and-logging.md` over every created file.
+1. Run `python _system/scripts/validate.py` (or `python3`, `py`). Without Python or without the script, walk the checklist in `_system/operating-contracts/validation-and-logging.md` over every created file.
 2. Fix every error and re-run.
 3. Write `logs/YYYY-MM-DD-vault-bootstrap.md` from `_templates/log.md`: the answers from every round, the files created, the branches applied, and the validator output summary. Validate the log too.
 
