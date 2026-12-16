@@ -1,4 +1,4 @@
-# agent-skills
+# skills
 
 [Agent Skills](https://agentskills.io) by Felipe Teixeira Moraes. Each skill is a folder under `skills/` that works in Claude Code, Cursor, Codex, Copilot, Gemini CLI and any other harness that reads `SKILL.md`.
 
@@ -15,9 +15,9 @@ Pick one method per agent; installing the same skill twice gives you two copies.
 
 | agent | command |
 |---|---|
-| Any (Claude Code, Cursor, Codex, Copilot, Gemini CLI, …) | `npx skills add fmoraes-dev/agent-skills --skill <skill>` (omit `--skill` to choose interactively; `--list` lists them) |
-| Claude Code (plugin) | `/plugin install <skill> --marketplace fmoraes-dev/agent-skills` (Claude Code ≥ 2.1.275); older: `/plugin marketplace add fmoraes-dev/agent-skills`, then `/plugin install <skill>@agent-skills` |
-| GitHub CLI ≥ 2.90 | `gh skill install fmoraes-dev/agent-skills <skill>` |
+| Any (Claude Code, Cursor, Codex, Copilot, Gemini CLI, …) | `npx skills add fmoraes-dev/skills --skill <skill>` (omit `--skill` to choose interactively; `--list` lists them) |
+| Claude Code (plugin) | `/plugin install <skill> --marketplace fmoraes-dev/skills` (Claude Code ≥ 2.1.275); older: `/plugin marketplace add fmoraes-dev/skills`, then `/plugin install <skill>@skills` |
+| GitHub CLI ≥ 2.90 | `gh skill install fmoraes-dev/skills <skill>` |
 | Manual | copy `skills/<skill>/` into `~/.claude/skills/`, `~/.agents/skills/`, or a project's `.agents/skills/` |
 
 If your harness blocks reads outside the working directory (Claude Code's `blockReadsOutsideWorkingDirectories`, sandboxed agents), a symlinked install loads `SKILL.md` but not the skill's references and assets. Install a real copy instead (`npx skills add … --copy`, or the manual copy), or allow the skill's directory (`claude --add-dir <path>`).
@@ -53,7 +53,7 @@ The agent interviews you in short rounds (each question comes with a recommended
 
 Thirteen optional branches cover what only some vaults need: source-system ingestion, large media, scoped subfolders, multi-writer git, search indexes, and more.
 
-**Install:** `npx skills add fmoraes-dev/agent-skills --skill create-knowledge-vault`, or in Claude Code `/plugin install create-knowledge-vault --marketplace fmoraes-dev/agent-skills`.
+**Install:** `npx skills add fmoraes-dev/skills --skill create-knowledge-vault`, or in Claude Code `/plugin install create-knowledge-vault --marketplace fmoraes-dev/skills`.
 
 **Use:** ask your agent to create a knowledge vault ("set up a knowledge vault for our platform team"). It surveys your machine, then asks its first round.
 
@@ -80,6 +80,6 @@ Three modes:
 
 For several profiles serving one operator, a doctrine reference covers division of labor, routing when ownership is unclear, standing mandates, gate proportionality, reporting cadence and a coordinator profile; another covers provisioning a new sibling (cloning, undoing inherited memory, enforcing limits in config, a fresh-session test).
 
-**Install:** `npx skills add fmoraes-dev/agent-skills --skill hermes-profile-identity-designer`, or copy `skills/hermes-profile-identity-designer/` into `~/.hermes/skills/` (or a profile's `skills/`).
+**Install:** `npx skills add fmoraes-dev/skills --skill hermes-profile-identity-designer`, or copy `skills/hermes-profile-identity-designer/` into `~/.hermes/skills/` (or a profile's `skills/`).
 
 **Use:** in Hermes, "create a SOUL.md for a research analyst profile", "grade this SOUL.md", or "standardize this SOUL.md but keep the voice and hard limits". The output targets `~/.hermes/profiles/<profile-name>/SOUL.md`; the skill never writes to a live profile without your confirmation.

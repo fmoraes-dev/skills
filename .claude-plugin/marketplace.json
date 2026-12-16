@@ -1,5 +1,5 @@
 {
-  "name": "agent-skills",
+  "name": "skills",
   "owner": {
     "name": "Felipe Teixeira Moraes"
   },
@@ -14,7 +14,7 @@
       "source": "./",
       "strict": false,
       "license": "MIT",
-      "homepage": "https://github.com/fmoraes-dev/agent-skills#create-knowledge-vault",
+      "homepage": "https://github.com/fmoraes-dev/skills#create-knowledge-vault",
       "skills": [
         "./skills/create-knowledge-vault"
       ]
@@ -25,7 +25,7 @@
       "source": "./",
       "strict": false,
       "license": "MIT",
-      "homepage": "https://github.com/fmoraes-dev/agent-skills#hermes-profile-identity-designer",
+      "homepage": "https://github.com/fmoraes-dev/skills#hermes-profile-identity-designer",
       "skills": [
         "./skills/hermes-profile-identity-designer"
       ]
